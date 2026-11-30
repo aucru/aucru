@@ -73,28 +73,28 @@
 ## Code Time
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C161%20hrs%2053%20mins-blue?style=social)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C163%20hrs%2044%20mins-blue?style=social)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-70%20hrs%202%20mins-blue?style=social)
 
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     81 commits          ████░░░░░░░░░░░░░░░░░░░░░   18.00 % 
-🌆 白天                     214 commits         ████████████░░░░░░░░░░░░░   47.56 % 
-🌃 傍晚                     123 commits         ███████░░░░░░░░░░░░░░░░░░   27.33 % 
-🌙 晚上                     32 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
+🌞 早晨                     81 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
+🌆 白天                     214 commits         ████████████░░░░░░░░░░░░░   47.45 % 
+🌃 傍晚                     124 commits         ███████░░░░░░░░░░░░░░░░░░   27.49 % 
+🌙 晚上                     32 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
 ```
 📅 **星期五 时的我最有干劲** 
 
 ```text
-星期一                      70 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
-星期二                      48 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
-星期三                      85 commits          █████░░░░░░░░░░░░░░░░░░░░   18.89 % 
-星期四                      65 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
-星期五                      130 commits         ███████░░░░░░░░░░░░░░░░░░   28.89 % 
-星期六                      50 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
-星期日                      2 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
+星期一                      70 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.52 % 
+星期二                      48 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
+星期三                      85 commits          █████░░░░░░░░░░░░░░░░░░░░   18.85 % 
+星期四                      65 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.41 % 
+星期五                      130 commits         ███████░░░░░░░░░░░░░░░░░░   28.82 % 
+星期六                      50 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.09 % 
+星期日                      3 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
 ```
 
 
@@ -104,26 +104,26 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-YAML                     13 hrs 49 mins      ████████████░░░░░░░░░░░░░   46.01 % 
-Other                    11 hrs 11 mins      █████████░░░░░░░░░░░░░░░░   37.23 % 
-Text                     1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
-Python                   52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
-Docker                   52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
+YAML                     14 hrs 37 mins      ████████████░░░░░░░░░░░░░   46.48 % 
+Other                    11 hrs 12 mins      █████████░░░░░░░░░░░░░░░░   35.61 % 
+Python                   52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
+Docker                   52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
+Text                     47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
 
 🔥 编辑器: 
-IntelliJ IDEA            30 hrs 3 mins       █████████████████████████   100.00 % 
+IntelliJ IDEA            31 hrs 28 mins      █████████████████████████   100.00 % 
 
 💻 操作系统: 
-Windows                  28 hrs 34 mins      ████████████████████████░   95.05 % 
-Mac                      1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
+Windows                  29 hrs 59 mins      ████████████████████████░   95.27 % 
+Mac                      1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 19 mins (50.96%)
+⏱ AI Coding Time: 15 hrs 19 mins (48.66%)
 
-✍️ 550 lines written by AI, 896 lines written by hand (38.04% AI-written)
+✍️ 550 lines written by AI, 1,745 lines written by hand (23.97% AI-written)
 
 🔤 3,155,308 Input Tokens, 205,202 Output Tokens
 
@@ -134,20 +134,20 @@ Mac                      1 hr 29 mins        █░░░░░░░░░░�
 GPT                      615 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 38.04% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 23.97% of written lines came from AI
 📄 Detailed Prompter — average 690 characters per prompt
 🔁 Iterative Prompter — average 12 prompts per session
-🔍 Hands-On Reviewer — 67.18% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 77.94% of changed lines were hand-edited
 ```
 
 **我最常使用 Rust** 
 
 ```text
-Shell                    3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
-TypeScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
-JavaScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
-Python                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
-PowerShell               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+JavaScript               4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
+Shell                    3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+TypeScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+Python                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+PowerShell               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 ```
 
 
@@ -157,5 +157,5 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/aucru/aucru/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 23:55:32 UTC
+ Last Updated on 30/11/2026 00:40:09 UTC
 <!--END_SECTION:waka-->
