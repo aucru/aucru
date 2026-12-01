@@ -80,21 +80,21 @@
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     81 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
-🌆 白天                     214 commits         ████████████░░░░░░░░░░░░░   47.45 % 
-🌃 傍晚                     124 commits         ███████░░░░░░░░░░░░░░░░░░   27.49 % 
-🌙 晚上                     32 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
+🌞 早晨                     81 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.88 % 
+🌆 白天                     216 commits         ████████████░░░░░░░░░░░░░   47.68 % 
+🌃 傍晚                     124 commits         ███████░░░░░░░░░░░░░░░░░░   27.37 % 
+🌙 晚上                     32 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
 ```
 📅 **星期五 时的我最有干劲** 
 
 ```text
-星期一                      70 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.52 % 
-星期二                      48 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
-星期三                      85 commits          █████░░░░░░░░░░░░░░░░░░░░   18.85 % 
-星期四                      65 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.41 % 
-星期五                      130 commits         ███████░░░░░░░░░░░░░░░░░░   28.82 % 
-星期六                      50 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.09 % 
-星期日                      3 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
+星期一                      70 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.45 % 
+星期二                      50 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.04 % 
+星期三                      85 commits          █████░░░░░░░░░░░░░░░░░░░░   18.76 % 
+星期四                      65 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
+星期五                      130 commits         ███████░░░░░░░░░░░░░░░░░░   28.70 % 
+星期六                      50 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.04 % 
+星期日                      3 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 ```
 
 
@@ -104,40 +104,40 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-YAML                     14 hrs 37 mins      ████████████░░░░░░░░░░░░░   46.48 % 
-Other                    11 hrs 12 mins      █████████░░░░░░░░░░░░░░░░   35.61 % 
-Python                   52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
-Docker                   52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
-Text                     47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
+YAML                     9 hrs 45 mins       ███████████░░░░░░░░░░░░░░   42.24 % 
+Other                    8 hrs 55 mins       ██████████░░░░░░░░░░░░░░░   38.66 % 
+Python                   52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
+JavaScript               32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
+Text                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
 
 🔥 编辑器: 
-IntelliJ IDEA            31 hrs 28 mins      █████████████████████████   100.00 % 
+IntelliJ IDEA            23 hrs 6 mins       █████████████████████████   100.00 % 
 
 💻 操作系统: 
-Windows                  29 hrs 59 mins      ████████████████████████░   95.27 % 
-Mac                      1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+Windows                  21 hrs 36 mins      ███████████████████████░░   93.56 % 
+Mac                      1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 19 mins (48.66%)
+⏱ AI Coding Time: 12 hrs 7 mins (52.46%)
 
-✍️ 550 lines written by AI, 1,745 lines written by hand (23.97% AI-written)
+✍️ 443 lines written by AI, 1,584 lines written by hand (21.85% AI-written)
 
-🔤 3,155,308 Input Tokens, 205,202 Output Tokens
+🔤 2,691,327 Input Tokens, 165,745 Output Tokens
 
-💵 $16.48 Estimated AI Cost This Week
+💵 $14.49 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 379 AI Prompts
+🧠 22 AI Sessions, 296 AI Prompts
 
-GPT                      615 lines           █████████████████████████   100.00 % 
+GPT                      508 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 23.97% of written lines came from AI
-📄 Detailed Prompter — average 690 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🔍 Hands-On Reviewer — 77.94% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 21.85% of written lines came from AI
+📄 Detailed Prompter — average 796 characters per prompt
+🔁 Iterative Prompter — average 13 prompts per session
+🔍 Hands-On Reviewer — 77.79% of changed lines were hand-edited
 ```
 
 **我最常使用 Rust** 
@@ -157,5 +157,5 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/aucru/aucru/main/assets/bar_graph.png)
 
 
- Last Updated on 30/11/2026 00:40:09 UTC
+ Last Updated on 01/12/2026 08:42:54 UTC
 <!--END_SECTION:waka-->
