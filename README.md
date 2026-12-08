@@ -104,37 +104,37 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    10 hrs 32 mins      █████████████████░░░░░░░░   68.96 % 
-YAML                     1 hr 46 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
-Markdown                 50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
-INI                      28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
-HTML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
+Other                    10 hrs 2 mins       █████████████████░░░░░░░░   67.92 % 
+YAML                     1 hr 46 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.96 % 
+Markdown                 50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+INI                      28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
+HTML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
 
 🔥 编辑器: 
-IntelliJ IDEA            15 hrs 16 mins      █████████████████████████   100.00 % 
+IntelliJ IDEA            14 hrs 47 mins      █████████████████████████   100.00 % 
 
 💻 操作系统: 
-Windows                  15 hrs 16 mins      █████████████████████████   100.00 % 
+Windows                  14 hrs 47 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 12 mins (86.42%)
+⏱ AI Coding Time: 12 hrs 42 mins (85.96%)
 
 ✍️ 150 lines written by AI, 170 lines written by hand (46.88% AI-written)
 
-🔤 2,956,951 Input Tokens, 199,628 Output Tokens
+🔤 2,955,538 Input Tokens, 199,331 Output Tokens
 
-💵 $12.82 Estimated AI Cost This Week
+💵 $12.81 Estimated AI Cost This Week
 
-🧠 40 AI Sessions, 293 AI Prompts
+🧠 39 AI Sessions, 272 AI Prompts
 
 GPT                      169 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 ⚖️ Balanced with AI — 46.88% of written lines came from AI
-📄 Detailed Prompter — average 569 characters per prompt
+📄 Detailed Prompter — average 598 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
 🔍 Hands-On Reviewer — 57.22% of changed lines were hand-edited
 ```
@@ -156,5 +156,5 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/aucru/aucru/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 00:33:55 UTC
+ Last Updated on 08/12/2026 06:15:39 UTC
 <!--END_SECTION:waka-->
