@@ -104,38 +104,38 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    8 hrs 41 mins       ██████████████████░░░░░░░   73.35 % 
-YAML                     1 hr 41 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
-Markdown                 43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
-HTML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
-HTTP Request             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
+Other                    6 hrs               ████████████████░░░░░░░░░   65.54 % 
+YAML                     1 hr 41 mins        █████░░░░░░░░░░░░░░░░░░░░   18.43 % 
+Markdown                 43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
+HTML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
+HTTP Request             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
 
 🔥 编辑器: 
-IntelliJ IDEA            11 hrs 51 mins      █████████████████████████   100.00 % 
+IntelliJ IDEA            9 hrs 10 mins       █████████████████████████   100.00 % 
 
 💻 操作系统: 
-Windows                  11 hrs 51 mins      █████████████████████████   100.00 % 
+Windows                  9 hrs 10 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 54 mins (91.92%)
+⏱ AI Coding Time: 8 hrs 12 mins (89.56%)
 
 ✍️ 150 lines written by AI, 27 lines written by hand (84.75% AI-written)
 
-🔤 2,706,185 Input Tokens, 178,609 Output Tokens
+🔤 2,259,365 Input Tokens, 140,090 Output Tokens
 
-💵 $11.84 Estimated AI Cost This Week
+💵 $10.14 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 245 AI Prompts
+🧠 23 AI Sessions, 204 AI Prompts
 
 GPT                      169 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 84.75% of written lines came from AI
-📄 Detailed Prompter — average 627 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
+📄 Detailed Prompter — average 737 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
 🚀 High AI Trust — 32.13% of changed lines were hand-edited
 ```
 
@@ -156,5 +156,5 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/aucru/aucru/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 03:55:00 UTC
+ Last Updated on 10/12/2026 07:52:53 UTC
 <!--END_SECTION:waka-->
