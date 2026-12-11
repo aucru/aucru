@@ -104,39 +104,39 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    6 hrs               ████████████████░░░░░░░░░   65.54 % 
-YAML                     1 hr 41 mins        █████░░░░░░░░░░░░░░░░░░░░   18.43 % 
-Markdown                 43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
-HTML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
-HTTP Request             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+Other                    3 hrs 16 mins       ███████████████░░░░░░░░░░   60.44 % 
+YAML                     1 hr 10 mins        █████░░░░░░░░░░░░░░░░░░░░   21.79 % 
+Markdown                 26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
+HTML                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
+Docker                   5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
 
 🔥 编辑器: 
-IntelliJ IDEA            9 hrs 10 mins       █████████████████████████   100.00 % 
+IntelliJ IDEA            5 hrs 25 mins       █████████████████████████   100.00 % 
 
 💻 操作系统: 
-Windows                  9 hrs 10 mins       █████████████████████████   100.00 % 
+Windows                  5 hrs 25 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 12 mins (89.56%)
+⏱ AI Coding Time: 4 hrs 51 mins (89.64%)
 
-✍️ 150 lines written by AI, 27 lines written by hand (84.75% AI-written)
+✍️ 85 lines written by AI, 6 lines written by hand (93.41% AI-written)
 
-🔤 2,259,365 Input Tokens, 140,090 Output Tokens
+🔤 1,495,008 Input Tokens, 90,053 Output Tokens
 
-💵 $10.14 Estimated AI Cost This Week
+💵 $7.07 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 204 AI Prompts
+🧠 12 AI Sessions, 125 AI Prompts
 
-GPT                      169 lines           █████████████████████████   100.00 % 
+GPT                      99 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 84.75% of written lines came from AI
-📄 Detailed Prompter — average 737 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 32.13% of changed lines were hand-edited
+🤖 AI-Driven — 93.41% of written lines came from AI
+📄 Detailed Prompter — average 945 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 14.66% of changed lines were hand-edited
 ```
 
 **我最常使用 Rust** 
@@ -156,5 +156,5 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/aucru/aucru/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 07:52:53 UTC
+ Last Updated on 11/12/2026 09:24:36 UTC
 <!--END_SECTION:waka-->
