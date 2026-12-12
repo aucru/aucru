@@ -104,39 +104,19 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    3 hrs 16 mins       ███████████████░░░░░░░░░░   60.44 % 
-YAML                     1 hr 10 mins        █████░░░░░░░░░░░░░░░░░░░░   21.79 % 
-Markdown                 26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
-HTML                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
-Docker                   5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
+本周没有记录到任何活动
 
 🔥 编辑器: 
-IntelliJ IDEA            5 hrs 25 mins       █████████████████████████   100.00 % 
+本周没有记录到任何活动
 
 💻 操作系统: 
-Windows                  5 hrs 25 mins       █████████████████████████   100.00 % 
+本周没有记录到任何活动
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 51 mins (89.64%)
-
-✍️ 85 lines written by AI, 6 lines written by hand (93.41% AI-written)
-
-🔤 1,495,008 Input Tokens, 90,053 Output Tokens
-
-💵 $7.07 Estimated AI Cost This Week
-
-🧠 12 AI Sessions, 125 AI Prompts
-
-GPT                      99 lines            █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 93.41% of written lines came from AI
-📄 Detailed Prompter — average 945 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 14.66% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **我最常使用 Rust** 
@@ -156,5 +136,5 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/aucru/aucru/main/assets/bar_graph.png)
 
 
- Last Updated on 11/12/2026 09:24:36 UTC
+ Last Updated on 12/12/2026 09:54:53 UTC
 <!--END_SECTION:waka-->
