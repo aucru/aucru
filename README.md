@@ -75,7 +75,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C168%20hrs%2025%20mins-blue?style=social)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-80%20hrs%2050%20mins-blue?style=social)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-81%20hrs%2021%20mins-blue?style=social)
 
 **我是早鸟 🐤** 
 
@@ -104,35 +104,35 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    3 hrs 21 mins       █████████████████████████   99.97 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+Other                    2 hrs 4 mins        █████████████████████████   99.95 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🔥 编辑器: 
-IntelliJ IDEA            3 hrs 22 mins       █████████████████████████   100.00 % 
+IntelliJ IDEA            2 hrs 4 mins        █████████████████████████   100.00 % 
 
 💻 操作系统: 
-Windows                  3 hrs 22 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 4 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 21 mins (99.97%)
+⏱ AI Coding Time: 2 hrs 4 mins (99.95%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 297,965 Input Tokens, 16,221 Output Tokens
+🔤 350,009 Input Tokens, 12,563 Output Tokens
 
-💵 $1.56 Estimated AI Cost This Week
+💵 $1.51 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 57 AI Prompts
+🧠 12 AI Sessions, 34 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 204 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📝 Concise Prompter — average 282 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -153,5 +153,5 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/aucru/aucru/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 01:00:18 UTC
+ Last Updated on 22/12/2026 23:30:41 UTC
 <!--END_SECTION:waka-->
