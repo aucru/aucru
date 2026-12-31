@@ -73,9 +73,9 @@
 ## Code Time
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C172%20hrs%203%20mins-blue?style=social)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C172%20hrs%2010%20mins-blue?style=social)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-88%20hrs%2030%20mins-blue?style=social)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-88%20hrs%2038%20mins-blue?style=social)
 
 **我是早鸟 🐤** 
 
@@ -104,40 +104,39 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    4 hrs 5 mins        █████████████░░░░░░░░░░░░   53.03 % 
-YAML                     1 hr 58 mins        ██████░░░░░░░░░░░░░░░░░░░   25.66 % 
-Markdown                 29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
-Python                   26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
-Docker                   16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
+Other                    4 hrs 5 mins        ███████████████████░░░░░░   77.32 % 
+Python                   26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
+SQL                      16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
+Markdown                 15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
+YAML                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
 
 🔥 编辑器: 
-IntelliJ IDEA            7 hrs 43 mins       █████████████████████████   100.00 % 
+IntelliJ IDEA            5 hrs 17 mins       █████████████████████████   100.00 % 
 
 💻 操作系统: 
-Windows                  7 hrs 30 mins       ████████████████████████░   97.16 % 
-Mac                      13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
+Windows                  5 hrs 17 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 9 mins (92.69%)
+⏱ AI Coding Time: 5 hrs 13 mins (98.69%)
 
-✍️ 1,601 lines written by AI, 84 lines written by hand (95.01% AI-written)
+✍️ 1,404 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 1,064,988 Input Tokens, 241,294 Output Tokens
+🔤 637,734 Input Tokens, 167,964 Output Tokens
 
-💵 $34.72 Estimated AI Cost This Week
+💵 $23.11 Estimated AI Cost This Week
 
-🧠 20 AI Sessions, 70 AI Prompts
+🧠 14 AI Sessions, 53 AI Prompts
 
-GPT                      1,641 lines         █████████████████████████   100.00 % 
+GPT                      1,426 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 95.01% of written lines came from AI
-📝 Concise Prompter — average 314 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 221 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 5.64% of changed lines were hand-edited
+🚀 High AI Trust — 0.07% of changed lines were hand-edited
 ```
 
 **我最常使用 Rust** 
@@ -157,5 +156,5 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/aucru/aucru/main/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 23:57:07 UTC
+ Last Updated on 31/12/2026 23:53:10 UTC
 <!--END_SECTION:waka-->
