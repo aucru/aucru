@@ -104,39 +104,36 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    4 hrs 5 mins        ███████████████████░░░░░░   77.32 % 
-Python                   26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
-SQL                      16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
-Markdown                 15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
-YAML                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
+Other                    2 hrs 57 mins       ███████████████████████░░   91.28 % 
+SQL                      16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
 
 🔥 编辑器: 
-IntelliJ IDEA            5 hrs 17 mins       █████████████████████████   100.00 % 
+IntelliJ IDEA            3 hrs 14 mins       █████████████████████████   100.00 % 
 
 💻 操作系统: 
-Windows                  5 hrs 17 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 14 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 13 mins (98.69%)
+⏱ AI Coding Time: 3 hrs 10 mins (98.27%)
 
-✍️ 1,404 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 637,734 Input Tokens, 167,964 Output Tokens
+🔤 400,339 Input Tokens, 75,328 Output Tokens
 
-💵 $23.11 Estimated AI Cost This Week
+💵 $13.40 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 53 AI Prompts
+🧠 9 AI Sessions, 38 AI Prompts
 
-GPT                      1,426 lines         █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 221 characters per prompt
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 105 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.07% of changed lines were hand-edited
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **我最常使用 Rust** 
@@ -156,5 +153,5 @@ PowerShell               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/aucru/aucru/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 23:53:10 UTC
+ Last Updated on 02/01/2027 00:01:32 UTC
 <!--END_SECTION:waka-->
